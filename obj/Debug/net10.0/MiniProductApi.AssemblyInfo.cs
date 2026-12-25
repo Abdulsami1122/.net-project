@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniProductApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26c0d28ab273b73f16ff395a4a1fb19d3364a492")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniProductApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniProductApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

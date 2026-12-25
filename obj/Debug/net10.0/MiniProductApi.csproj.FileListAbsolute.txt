@@ -33,3 +33,4 @@ D:\DotNet\MiniProductApi\obj\Debug\net10.0\ref\MiniProductApi.dll
 D:\DotNet\MiniProductApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\DotNet\MiniProductApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\DotNet\MiniProductApi\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\DotNet\MiniProductApi\obj\Debug\net10.0\MiniProductApi.sourcelink.json
